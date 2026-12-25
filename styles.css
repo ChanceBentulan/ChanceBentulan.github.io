@@ -268,10 +268,18 @@ img { max-width: 100%; display: block; }
   display: flex;
   gap: 8px;
   margin-top: auto;
+  align-items: center;
   margin-left: -10px;
 }
 .hero__socials a { padding: 10px; transition: color 0.2s; }
 .hero__socials a:hover { color: var(--accent); }
+.hero__socials .hero__resume {
+  margin: 0 8px 0 10px;
+  padding: 7px 16px;
+  font-weight: 700;
+  background: var(--surface);
+  border: var(--outline);
+}
 .hero__socials svg { width: 24px; height: 24px; display: block; }
 
 /* Hero entrance — staggered rise-in on load */
@@ -407,6 +415,7 @@ img { max-width: 100%; display: block; }
   display: grid;
   gap: 36px;
 }
+.about__text p, .contact__lead { max-width: 68ch; }
 .about__text p { color: var(--text-muted); margin-bottom: 16px; }
 .focus {
   list-style: none;
@@ -503,6 +512,7 @@ img { max-width: 100%; display: block; }
 .projects {
   display: grid;
   grid-template-columns: minmax(0, 1fr);   /* one project per row */
+  container-type: inline-size;
   gap: 24px;
 }
 .card {
@@ -515,6 +525,27 @@ img { max-width: 100%; display: block; }
   cursor: pointer;
   transform-style: preserve-3d;
   transition: transform 0.12s ease, background 0.25s;
+  gap: 22px;
+}
+.card__image {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ink);
+}
+.card__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+/* Stacked cards: screenshot, text, then tags */
+.card__media { display: contents; }
+.card__tags { order: 1; }
+/* Wide cards: screenshot and tags on the left, text on the right */
+@container (min-width: 620px) {
+  .card { flex-direction: row; align-items: flex-start; gap: 28px; }
+  .card__media { display: block; width: 44%; flex-shrink: 0; }
+  .card__media .card__tags { margin-top: 18px; }
+  .card__body { flex: 1; }
 }
 /* Stretch the project link to cover the whole card */
 .card__links a::after {
@@ -578,15 +609,18 @@ img { max-width: 100%; display: block; }
   50%      { opacity: 0.6; box-shadow: 0 0 0 4px transparent; }
 }
 .card__desc { color: var(--text-muted); font-size: 0.95rem; }
+/* What I did on the project */
+.card__role {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ink);
+  font-size: 0.95rem;
+}
 .card__tags {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  /* Push tags to the card's bottom edge so they align across a row
-     regardless of how many lines the description wraps to. */
-  margin-top: auto;
-  padding-top: 18px;
 }
 .card__tags li {
   font-size: 0.75rem;
@@ -719,7 +753,7 @@ img { max-width: 100%; display: block; }
 /* Desktop — the pinned hero replaces the top bar */
 @media (min-width: 1024px) {
   .nav, .scroll-progress, .footer__socials { display: none; }
-  .content .container { max-width: 860px; margin: 0; padding: 0 56px; }
+  .content .container { max-width: 1120px; margin: 0; padding: 0 56px; }
   .content .section { padding: 72px 0; }
   .content .section--contact { padding-bottom: 96px; }
   .section__title--center { justify-content: flex-start; }

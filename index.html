@@ -13,12 +13,15 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Chance Bentulan — Full Stack Developer" />
   <meta property="og:description" content="Full stack developer based in Cebu, Philippines, building web apps with Vue, React, Django, and more. Available for remote work worldwide." />
-  <meta property="og:image" content="https://chancebentulan.com/profile.jpeg" />
+  <meta property="og:image" content="https://chancebentulan.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Chance Bentulan, full stack developer" />
   <meta property="og:url" content="https://chancebentulan.com/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chance Bentulan — Full Stack Developer" />
   <meta name="twitter:description" content="Full stack developer based in Cebu, Philippines, building web apps with Vue, React, Django, and more." />
-  <meta name="twitter:image" content="https://chancebentulan.com/profile.jpeg" />
+  <meta name="twitter:image" content="https://chancebentulan.com/og-image.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -63,6 +66,7 @@
           <div class="hero__actions">
             <a href="#projects" class="btn btn--primary">View my work</a>
             <a href="#contact" class="btn btn--ghost">Get in touch</a>
+            <a href="Chance_Bentulan_Resume.pdf" target="_blank" rel="noopener" class="btn btn--ghost">Résumé</a>
           </div>
         </div>
         <div class="hero__media">
@@ -78,6 +82,7 @@
           <a href="#contact">Contact</a>
         </nav>
         <div class="hero__socials">
+          <a href="Chance_Bentulan_Resume.pdf" target="_blank" rel="noopener" class="hero__resume">Résumé</a>
           <a href="mailto:chancebentulan@gmail.com" aria-label="Email" title="Email">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m2 7 10 6 10-6"></path></svg>
           </a>
@@ -117,6 +122,10 @@
               I mostly work with Vue, React, Django and PostgreSQL, and use
               Docker, AWS and GitHub Actions to ship. I've also worked with
               Flask, and I use Claude for AI tooling.
+            </p>
+            <p>
+              I've also led a development team, planning features and
+              delegating work while staying hands-on.
             </p>
             <p>Here's what I focus on:</p>
             <ul class="focus">
@@ -187,7 +196,7 @@
                 </span>
                 <div class="about__fact-text">
                   <dt>Experience</dt>
-                  <dd>5 years</dd>
+                  <dd>4+ years</dd>
                 </div>
               </div>
             </dl>
@@ -202,181 +211,265 @@
         <h2 class="section__title">Projects</h2>
         <div class="projects">
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Caterlink</h3>
-              <div class="card__links">
-                <a href="https://caterlink.ph/" target="_blank" rel="noopener" aria-label="View Caterlink" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/caterlink.webp" alt="Caterlink homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>React</li>
+                <li>Tailwind CSS</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              A business management platform for caterers in the Philippines —
-              bringing quotes, bookings, recipe costing, shopping lists,
-              equipment, crew schedules, and payment tracking together, from
-              first inquiry to final payment. Currently in free beta.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>React</li>
-              <li>Tailwind CSS</li>
-              <li>FastAPI</li>
-              <li>PostgreSQL</li>
-              <li>AWS</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Caterlink</h3>
+                <div class="card__links">
+                  <a href="https://caterlink.ph/" target="_blank" rel="noopener" aria-label="View Caterlink" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                A business management platform for caterers in the Philippines —
+                bringing quotes, bookings, recipe costing, shopping lists,
+                equipment, crew schedules, and payment tracking together, from
+                first inquiry to final payment. Currently in free beta.
+              </p>
+              <p class="card__role">
+                <strong>Co-founder.</strong> I build
+                features end to end, from data models and API endpoints to the
+                pages that use them. I also integrated OAuth and Google Maps.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Gold Mine</h3>
-              <div class="card__links">
-                <a href="https://www.goldminejewelers.com/" target="_blank" rel="noopener" aria-label="View Gold Mine" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/hqzen.webp" alt="HQZen homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Vue</li>
+                <li>Vuex</li>
+                <li>Django</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              An e-commerce storefront for Gold Mine Duty Free Jewelers, a
-              luxury watch and jewelry retailer with boutiques across the
-              Caribbean — featuring curated collections from brands like
-              Hublot, Zenith, and TAG Heuer, browsable by category and
-              gemstone, with store locations and inquiry pages.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Next.js</li>
-              <li>Tailwind CSS</li>
-              <li>Sanity</li>
-              <li>Vercel</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">HQZen</h3>
+                <div class="card__links">
+                  <a href="https://hqzen.com/" target="_blank" rel="noopener" aria-label="View HQZen" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                A workforce and productivity platform for BPO and remote teams —
+                bringing recruitment, attendance and time tracking, productivity
+                monitoring, and task management together in one managed system.
+              </p>
+              <p class="card__role">
+                <strong>Lead full stack developer.</strong> I started on the
+                frontend, moved to full stack, and grew into leading the team. I
+                planned features, delegated tasks, and supported team members
+                while still building hands-on.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Vito Selma</h3>
-              <div class="card__links">
-                <a href="https://www.vitoselma.com/" target="_blank" rel="noopener" aria-label="View Vito Selma" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/vito-selma.webp" alt="Vito Selma homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Next.js</li>
+                <li>Tailwind CSS</li>
+                <li>Sanity</li>
+                <li>Vercel</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              A showcase site for interior designer Vito Selma — presenting his
-              collections and products, featured articles, completed works, and
-              showrooms, alongside an about page and a contact form for quotation
-              requests and general inquiries.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Next.js</li>
-              <li>Tailwind CSS</li>
-              <li>Sanity</li>
-              <li>Vercel</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Vito Selma</h3>
+                <div class="card__links">
+                  <a href="https://www.vitoselma.com/" target="_blank" rel="noopener" aria-label="View Vito Selma" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                A showcase site for interior designer Vito Selma — presenting his
+                collections and products, featured articles, completed works, and
+                showrooms, alongside an about page and a contact form for quotation
+                requests and general inquiries.
+              </p>
+              <p class="card__role">
+                <strong>Sole developer.</strong> I handled everything from
+                choosing the stack to building and deploying the site, and
+                contributed ideas to the design.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Global Trade Alert</h3>
-              <div class="card__links">
-                <a href="https://globaltradealert.org/" target="_blank" rel="noopener" aria-label="View Global Trade Alert" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/gold-mine.webp" alt="Gold Mine homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Next.js</li>
+                <li>Tailwind CSS</li>
+                <li>Sanity</li>
+                <li>Vercel</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              An independent watchdog tracking government policies that affect
-              international trade. A searchable database, data center, and API
-              let policymakers, businesses, and researchers monitor trade and
-              industrial policy changes worldwide.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Nuxt</li>
-              <li>Tailwind CSS</li>
-              <li>Django</li>
-              <li>PostgreSQL</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Gold Mine</h3>
+                <div class="card__links">
+                  <a href="https://www.goldminejewelers.com/" target="_blank" rel="noopener" aria-label="View Gold Mine" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                An e-commerce storefront for Gold Mine Duty Free Jewelers, a
+                luxury watch and jewelry retailer with boutiques across the
+                Caribbean — featuring curated collections from brands like
+                Hublot, Zenith, and TAG Heuer, browsable by category and
+                gemstone, with store locations and inquiry pages.
+              </p>
+              <p class="card__role">
+                <strong>Sole developer.</strong> I chose the stack, then built
+                and deployed the whole site. I also gave input on the design,
+                working with the designer.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Digital Policy Alert</h3>
-              <div class="card__links">
-                <a href="https://digitalpolicyalert.org/" target="_blank" rel="noopener" aria-label="View Digital Policy Alert" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/global-trade-alert.webp" alt="Global Trade Alert homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Nuxt</li>
+                <li>Tailwind CSS</li>
+                <li>Django</li>
+                <li>PostgreSQL</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              A platform monitoring digital-economy regulation across the globe —
-              tracking consultations, laws, and enforcement around AI, data
-              privacy, and digital services, with exploration by country and
-              sector plus custom alerts and API access.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Nuxt</li>
-              <li>Django</li>
-              <li>PostgreSQL</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Global Trade Alert</h3>
+                <div class="card__links">
+                  <a href="https://globaltradealert.org/" target="_blank" rel="noopener" aria-label="View Global Trade Alert" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                An independent watchdog tracking government policies that affect
+                international trade. A searchable database, data center, and API
+                let policymakers, businesses, and researchers monitor trade and
+                industrial policy changes worldwide.
+              </p>
+              <p class="card__role">
+                <strong>Full stack developer.</strong> I built new pages from
+                design files, created the Django models, serializers, and API
+                endpoints behind them, and connected it all to the Nuxt frontend.
+                I also worked on the email features and newsletters.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">Maxee PMS</h3>
-              <div class="card__links">
-                <a href="https://hotel.applive.io/" target="_blank" rel="noopener" aria-label="View Maxee PMS" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/digital-policy-alert.webp" alt="Digital Policy Alert homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Nuxt</li>
+                <li>Django</li>
+                <li>PostgreSQL</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              A hotel property management system (PMS) for day-to-day hospitality
-              operations — handling reservations, room and availability
-              management, guest check-in/out, and billing from a single
-              dashboard.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Vue</li>
-              <li>Pinia</li>
-              <li>FastAPI</li>
-              <li>PostgreSQL</li>
-              <li>AWS</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Digital Policy Alert</h3>
+                <div class="card__links">
+                  <a href="https://digitalpolicyalert.org/" target="_blank" rel="noopener" aria-label="View Digital Policy Alert" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                A platform monitoring digital-economy regulation across the globe —
+                tracking consultations, laws, and enforcement around AI, data
+                privacy, and digital services, with exploration by country and
+                sector plus custom alerts and API access.
+              </p>
+              <p class="card__role">
+                <strong>Full stack developer.</strong> I took new pages from
+                design to working feature: Django models, serializers, and
+                endpoints on the back end, integrated into the Nuxt frontend. My
+                work also covered newsletters and other email features.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">HQZen</h3>
-              <div class="card__links">
-                <a href="https://hqzen.com/" target="_blank" rel="noopener" aria-label="View HQZen" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/maxee-pms.webp" alt="Maxee PMS login page" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Vue</li>
+                <li>Pinia</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              A workforce and productivity platform for BPO and remote teams —
-              bringing recruitment, attendance and time tracking, productivity
-              monitoring, and task management together in one managed system.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Vue</li>
-              <li>Vuex</li>
-              <li>Django</li>
-              <li>PostgreSQL</li>
-              <li>AWS</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">Maxee PMS</h3>
+                <div class="card__links">
+                  <a href="https://hotel.applive.io/" target="_blank" rel="noopener" aria-label="View Maxee PMS" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                A hotel property management system (PMS) for day-to-day hospitality
+                operations — handling reservations, room and availability
+                management, guest check-in/out, and billing from a single
+                dashboard.
+              </p>
+              <p class="card__role">
+                <strong>Full stack developer.</strong> I implemented features
+                on both sides of the app, building the Vue interface and the
+                FastAPI back end and integrating the two.
+              </p>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card__top">
-              <h3 class="card__title">BPOSeats</h3>
-              <div class="card__links">
-                <a href="https://bposeats.com/" target="_blank" rel="noopener" aria-label="View BPOSeats" title="View project">↗</a>
-              </div>
+            <div class="card__media">
+              <img class="card__image" src="projects/bposeats.webp" alt="BPOSeats homepage" width="1440" height="810" loading="lazy" />
+              <ul class="card__tags" aria-label="Tech stack">
+                <li>Vue</li>
+                <li>Vuex</li>
+                <li>Django</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+              </ul>
             </div>
-            <span class="card__status card__status--live">Live</span>
-            <p class="card__desc">
-              The client-facing site for a Philippine BPO provider, showcasing
-              seat-leasing, office space, and call-center outsourcing solutions
-              for companies building remote teams in Cebu.
-            </p>
-            <ul class="card__tags" aria-label="Tech stack">
-              <li>Vue</li>
-              <li>Vuex</li>
-              <li>Django</li>
-              <li>PostgreSQL</li>
-              <li>AWS</li>
-            </ul>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title">BPOSeats</h3>
+                <div class="card__links">
+                  <a href="https://bposeats.com/" target="_blank" rel="noopener" aria-label="View BPOSeats" title="View project">↗</a>
+                </div>
+              </div>
+              <span class="card__status card__status--live">Live</span>
+              <p class="card__desc">
+                The client-facing site for a Philippine BPO provider, showcasing
+                seat-leasing, office space, and call-center outsourcing solutions
+                for companies building remote teams in Cebu.
+              </p>
+              <p class="card__role">
+                <strong>Lead full stack developer.</strong> As on HQZen, I
+                worked my way up from frontend developer to team lead, planning
+                features and managing the team's work while writing code across
+                the stack.
+              </p>
+            </div>
           </article>
         </div>
       </div>
