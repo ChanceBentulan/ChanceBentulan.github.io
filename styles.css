@@ -417,7 +417,7 @@ img { max-width: 100%; display: block; }
 }
 .about__text p, .contact__lead { max-width: 68ch; }
 /* Avoid a single word stranded on the last line */
-.hero__lead, .about__text p { text-wrap: balance; }
+.hero__lead, .about__text p, .contact__lead { text-wrap: balance; }
 .about__text p { color: var(--text-muted); margin-bottom: 16px; }
 .about__card {
   background: var(--surface);
@@ -719,24 +719,16 @@ img { max-width: 100%; display: block; }
 .contact__link--primary:hover {
   color: var(--on-accent);
 }
-.contact__copy {
-  display: block;
-  margin: 22px auto 0;
-  font-family: inherit;
-  font-size: 0.9rem;
-  color: var(--text);
-  background: none;
-  border: 0;
-  cursor: pointer;
-  transition: color 0.2s;
-}
-.contact__copy:hover { text-decoration: underline; }
-.contact__copy.is-copied { font-weight: 600; }
+/* Copy button: shares .contact__link, with a fixed label width so it doesn't jump */
+.contact__copy { font-family: inherit; line-height: inherit; cursor: pointer; }
+.contact__copy span { min-width: 5.05em; }
+.contact__copy.is-copied { background: var(--yellow); }
 
 /* ============================================================
    Footer
    ============================================================ */
 .footer {
+  background: var(--pink);   /* continues the contact section */
   border-top: var(--outline);
   padding: 36px 0;
 }
@@ -751,7 +743,7 @@ img { max-width: 100%; display: block; }
 .footer__socials a:hover { color: var(--accent); }
 .footer__note {
   font-size: 0.8rem;
-  color: var(--text-faint);
+  color: var(--text);
 }
 
 /* ============================================================
@@ -759,6 +751,9 @@ img { max-width: 100%; display: block; }
    ============================================================ */
 /* Desktop — the pinned hero replaces the top bar */
 @media (min-width: 1024px) {
+  /* Page canvas matches both columns, so scrolling past the end never shows white */
+  body { background: linear-gradient(to right, var(--yellow) 42%, var(--pink) 42%); }
+  .content main { background: var(--bg); }
   .nav, .scroll-progress, .footer__socials { display: none; }
   .content .container { max-width: 1120px; margin: 0; padding: 0 56px; }
   .content .section { padding: 72px 0; }
@@ -767,7 +762,6 @@ img { max-width: 100%; display: block; }
   .contact__lead, .contact__cta { text-align: left; }
   .contact__info, .contact__links { justify-content: flex-start; }
   .contact__link { padding: 15px 26px; }
-  .contact__copy { margin-left: 0; }
   .footer__inner { align-items: flex-start; }
 }
 

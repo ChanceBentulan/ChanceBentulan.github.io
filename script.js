@@ -55,7 +55,7 @@ if ('IntersectionObserver' in window) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12 });
+  }, { rootMargin: '0px 0px -8% 0px' });  // any visible part counts, so tall sections still appear
   revealEls.forEach((el) => observer.observe(el));
 } else {
   revealEls.forEach((el) => el.classList.add('is-visible'));
@@ -112,7 +112,8 @@ if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').mat
 const copyEmail = document.getElementById('copyEmail');
 
 if (copyEmail) {
-  const defaultLabel = copyEmail.textContent.trim();
+  const copyLabel = copyEmail.querySelector('span');
+  const defaultLabel = copyLabel.textContent;
   copyEmail.addEventListener('click', async () => {
     const email = copyEmail.dataset.email;
     try {
@@ -126,10 +127,10 @@ if (copyEmail) {
       document.execCommand('copy');
       document.body.removeChild(tmp);
     }
-    copyEmail.textContent = 'Copied to clipboard ✓';
+    copyLabel.textContent = 'Copied!';
     copyEmail.classList.add('is-copied');
     setTimeout(() => {
-      copyEmail.textContent = defaultLabel;
+      copyLabel.textContent = defaultLabel;
       copyEmail.classList.remove('is-copied');
     }, 2000);
   });
