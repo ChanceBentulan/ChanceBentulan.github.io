@@ -777,6 +777,19 @@ img { max-width: 100%; display: block; }
   .hero__media { width: 88px; }
 }
 
+/* Very large monitors — scale text and content up to suit the space */
+@media (min-width: 2200px) {
+  html { font-size: 118.75%; }          /* 19px base */
+  .hero__inner { max-width: 850px; padding-top: 56px; padding-bottom: 56px; }
+  .hero__media { width: clamp(88px, 19vh, 230px); }
+  .hero__lead { max-width: 560px; }
+  .hero__socials svg { width: 28px; height: 28px; }
+  .content .container { max-width: 1340px; padding: 0 64px; }
+  .content .section { padding: 88px 0; }
+  .job { grid-template-columns: 215px minmax(0, 1fr); }
+  .card { padding: 32px; }
+}
+
 /* Tablet & below — hero stacks above the content, top bar returns */
 @media (max-width: 1023px) {
   html { scroll-padding-top: 80px; }
