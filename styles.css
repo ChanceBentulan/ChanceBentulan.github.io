@@ -228,6 +228,12 @@ img { max-width: 100%; display: block; }
 }
 .content { min-width: 0; }
 .content main:focus { outline: none; }
+/* Some browser extensions stretch <main> to 100% height, which pushes the footer
+   out of the layout and leaves a white strip. Keep it sized to its content. */
+.content main {
+  height: auto !important;
+  min-height: 0 !important;
+}
 .hero {
   position: sticky;
   top: 0;
