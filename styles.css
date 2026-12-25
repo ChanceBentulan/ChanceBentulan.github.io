@@ -416,36 +416,9 @@ img { max-width: 100%; display: block; }
   gap: 36px;
 }
 .about__text p, .contact__lead { max-width: 68ch; }
+/* Avoid a single word stranded on the last line */
+.hero__lead, .about__text p { text-wrap: balance; }
 .about__text p { color: var(--text-muted); margin-bottom: 16px; }
-.focus {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-top: 16px;
-}
-.focus__item {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  font-size: 0.98rem;
-  color: var(--text);
-}
-.focus__icon {
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  width: 38px; height: 38px;
-  color: var(--accent);
-  background: var(--accent-soft);
-  border: 1px solid var(--ink);
-  transition: transform 0.2s, background 0.2s;
-}
-.focus__icon svg { width: 19px; height: 19px; }
-.focus__item:hover .focus__icon {
-  transform: translateY(-2px);
-  background: var(--yellow);
-}
 .about__card {
   background: var(--surface);
   border: var(--outline);
