@@ -45,7 +45,7 @@ navLinks.querySelectorAll('a').forEach((link) => {
 /* ------------------------------------------------------------
    Reveal sections / cards on scroll
 ------------------------------------------------------------ */
-const revealEls = document.querySelectorAll('.section, .card, .skills__group');
+const revealEls = document.querySelectorAll('.section, .card');
 
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
@@ -138,14 +138,23 @@ if (copyEmail) {
 /* ------------------------------------------------------------
    Scrollspy: highlight the nav link for the section in view
 ------------------------------------------------------------ */
+// Each section maps to its links in both the hero panel and the mobile menu.
 const linkMap = new Map();
-navLinks.querySelectorAll('a[href^="#"]').forEach((link) => {
+document.querySelectorAll('#heroNav a[href^="#"], #navLinks a[href^="#"]').forEach((link) => {
   const section = document.querySelector(link.getAttribute('href'));
-  if (section) linkMap.set(section, link);
+  if (!section) return;
+  if (!linkMap.has(section)) linkMap.set(section, []);
+  linkMap.get(section).push(link);
 });
 
-function setActiveLink(active) {
-  linkMap.forEach((link) => link.classList.toggle('is-active', link === active));
+function setActiveSection(active) {
+  linkMap.forEach((links, section) => {
+    links.forEach((link) => {
+      link.classList.toggle('is-active', section === active);
+      if (section === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  });
 }
 
 if ('IntersectionObserver' in window && linkMap.size) {
@@ -160,7 +169,7 @@ if ('IntersectionObserver' in window && linkMap.size) {
     visible.forEach((section) => {
       if (!topmost || section.offsetTop < topmost.offsetTop) topmost = section;
     });
-    setActiveLink(topmost ? linkMap.get(topmost) : null);
+    setActiveSection(topmost);
   }, { rootMargin: '-45% 0px -45% 0px' });
   linkMap.forEach((_, section) => spy.observe(section));
 }
