@@ -41,6 +41,7 @@
       </a>
       <nav class="nav__links" id="navLinks">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -78,6 +79,7 @@
         </div>
         <nav class="hero__nav" id="heroNav" aria-label="Sections">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -205,6 +207,52 @@
       </div>
     </section>
 
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__title">Experience</h2>
+        <ol class="jobs">
+          <li class="job">
+            <p class="job__dates">Jun 2026 – Present</p>
+            <div>
+              <h3 class="job__title">Independent Full Stack Developer</h3>
+              <p class="job__company">Self-employed</p>
+              <ul class="job__points">
+                <li>Designed and pitched a reusable website product built on Next.js, Sanity, and Vercel, then customized and launched it for two businesses: Gold Mine and Vito Selma.</li>
+                <li>Owned the full cycle, from pitch and requirements through build and deployment.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__dates">Nov 2024 – Jun 2026</p>
+            <div>
+              <h3 class="job__title">Full Stack Developer</h3>
+              <p class="job__company">Wellevate Inc.</p>
+              <p class="job__note">Client: SGEPT, Switzerland</p>
+              <ul class="job__points">
+                <li>Delivered full stack features across 5 products for a Swiss nonprofit that tracks trade and digital policy worldwide.</li>
+                <li>Built REST APIs with Django REST Framework for Vue and Nuxt frontends, plus Celery and Redis jobs for data updates and email notifications.</li>
+                <li>Contributed to a RAG-based AI chatbot for querying government policy documents.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__dates">Mar 2022 – Nov 2024</p>
+            <div>
+              <h3 class="job__title">Lead Full Stack Developer</h3>
+              <p class="job__company">BPOSeats</p>
+              <p class="job__note">Promoted from Frontend (2022) to Full Stack (2022) to Lead (2023)</p>
+              <ul class="job__points">
+                <li>Led a 16-person engineering team of 8 developers and 8 QA engineers, running sprints, code reviews, and mentoring.</li>
+                <li>Triaged urgent production bugs, and worked directly with the CEO and CTO on feature priorities.</li>
+                <li>Planned and led HQZen's new-employee onboarding feature, which earned the promotion to Lead.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- Projects -->
     <section class="section" id="projects">
       <div class="container">
@@ -295,8 +343,8 @@
               </div>
               <span class="card__status card__status--live">Live</span>
               <p class="card__desc">
-                A showcase site for interior designer Vito Selma — presenting his
-                collections and products, featured articles, completed works, and
+                A showcase site for Vito Selma, a furniture and product design
+                brand — presenting its collections and products, featured articles, completed works, and
                 showrooms, alongside an about page and a contact form for quotation
                 requests and general inquiries.
               </p>
@@ -408,7 +456,7 @@
 
           <article class="card">
             <div class="card__media">
-              <img class="card__image" src="projects/maxee-pms.webp" alt="Maxee PMS login page" width="1440" height="810" loading="lazy" />
+              <img class="card__image" src="projects/maxee-pms.webp" alt="Maxee PMS homepage" width="1440" height="810" loading="lazy" />
               <ul class="card__tags" aria-label="Tech stack">
                 <li>Vue</li>
                 <li>Pinia</li>
@@ -421,7 +469,7 @@
               <div class="card__top">
                 <h3 class="card__title">Maxee PMS</h3>
                 <div class="card__links">
-                  <a href="https://hotel.applive.io/" target="_blank" rel="noopener" aria-label="View Maxee PMS" title="View project">↗</a>
+                  <a href="https://www.maxee.io/pms/" target="_blank" rel="noopener" aria-label="View Maxee PMS" title="View project">↗</a>
                 </div>
               </div>
               <span class="card__status card__status--live">Live</span>
@@ -429,7 +477,8 @@
                 A hotel property management system (PMS) for day-to-day hospitality
                 operations — handling reservations, room and availability
                 management, guest check-in/out, and billing from a single
-                dashboard.
+                dashboard. Part of the Maxee suite, alongside point of sale and
+                payroll.
               </p>
               <p class="card__role">
                 <strong>Full stack developer.</strong> I implemented features

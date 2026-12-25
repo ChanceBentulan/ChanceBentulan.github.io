@@ -505,6 +505,40 @@ img { max-width: 100%; display: block; }
 }
 
 /* ============================================================
+   Experience
+   ============================================================ */
+#experience { border-top: var(--outline); }
+.jobs { list-style: none; container-type: inline-size; }
+.job {
+  display: grid;
+  gap: 6px 28px;
+  padding: 28px 0;
+  border-top: 1px solid var(--ink);
+}
+.job:first-child { border-top: 0; padding-top: 0; }
+.job:last-child { padding-bottom: 0; }
+@container (min-width: 620px) {
+  .job { grid-template-columns: 180px minmax(0, 1fr); }
+}
+.job__dates { font-weight: 600; line-height: 1.8; }
+.job__title {
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+.job__company { font-weight: 700; color: var(--accent); margin-top: 4px; }
+.job__note { font-size: 0.92rem; color: var(--text-faint); }
+.job__points {
+  max-width: 62ch;
+  margin-top: 12px;
+  padding-left: 18px;
+  color: var(--text-muted);
+}
+.job__points li + li { margin-top: 6px; }
+.job__points li::marker { color: var(--accent); }
+
+/* ============================================================
    Projects
    ============================================================ */
 #projects { background: var(--accent); }
